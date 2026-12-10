@@ -43,6 +43,7 @@ load {
 }
 
 memory {
+        memory_used_method = memavailable
         format = "RAM: %used | %total"
         threshold_degraded = "1G"
         format_degraded = "MEMORY < %available"
